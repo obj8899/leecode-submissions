@@ -130,6 +130,7 @@ Open for reference and learning purposes.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/obj8899/leecode-submissions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2409-count-days-spent-together](https://github.com/obj8899/leecode-submissions/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/obj8899/leecode-submissions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/obj8899/leecode-submissions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/obj8899/leecode-submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dynamic Programming
 |  |
@@ -288,6 +289,7 @@ Open for reference and learning purposes.
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/obj8899/leecode-submissions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/obj8899/leecode-submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/obj8899/leecode-submissions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/obj8899/leecode-submissions/tree/master/3894-traffic-signal-color) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -361,4 +363,5 @@ Open for reference and learning purposes.
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/obj8899/leecode-submissions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/obj8899/leecode-submissions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
