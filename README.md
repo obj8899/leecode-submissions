@@ -185,6 +185,7 @@ Open for reference and learning purposes.
 | [3882-minimum-xor-path-in-a-grid](https://github.com/obj8899/leecode-submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/obj8899/leecode-submissions/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/obj8899/leecode-submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/obj8899/leecode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -364,4 +365,8 @@ Open for reference and learning purposes.
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/obj8899/leecode-submissions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/obj8899/leecode-submissions/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/obj8899/leecode-submissions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
